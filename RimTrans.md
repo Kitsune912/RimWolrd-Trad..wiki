@@ -31,7 +31,8 @@ Abra o arquivo "Settings.xaml" com um editor de texto qualquer e cole este texto
   <s:Double x:Key="MainWindowHeight">667</s:Double>
   <s:Boolean x:Key="Selected_PortugueseBrazilian">True</s:Boolean>
   <s:Double x:Key="AddModWindowWidth">971</s:Double>
-</ResourceDictionary>```
+</ResourceDictionary>
+```
 
 Caso suas configurações não sejam compatíveis, você deve alterar o seguinte:
 
