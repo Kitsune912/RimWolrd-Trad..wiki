@@ -46,4 +46,4 @@ Insira a localização das modificações do RimWorld.
 
 ## Utilização
 
-![download](https://user-images.githubusercontent.com/81825142/158068388-3785079b-3da3-452c-8aaa-31aa06b06c47.png)
+Em Breve :(
