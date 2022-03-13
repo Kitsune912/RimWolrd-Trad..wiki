@@ -16,7 +16,7 @@ Você será encaminhado à pasta "Roaming", onde deve localizar a pasta "RimTran
 
 ![image](https://user-images.githubusercontent.com/81825142/158068166-682d55f8-4053-4f9e-83e8-bd5c1b088fac.png)
 
-Abra o arquivo "Settings.xaml" com um editor de texto qualquer e cole este texto no arquivo:
+Abra o arquivo "Settings.xaml" com um editor de texto qualquer e cole o texto abaixo no arquivo:
 
 ```<?xml version="1.0" encoding="utf-8"?>
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
