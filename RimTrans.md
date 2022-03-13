@@ -7,7 +7,7 @@ Vá a [este repositório](https://github.com/Aironsoft/RimTrans/releases/tag/v0.
 
 Para baixar, é apenas necessário um clique sobre o 'Asset'. Os arquivos serão encaminhados à pasta de 'Downloads' de seu navegador.
 
-### 2. Configurações Externas
+### 2. Configurações
 Aperte "Windows" + "R", digite: "%AppData%" e clique em "OK".
 
 ![image](https://user-images.githubusercontent.com/81825142/158068122-7758adf3-5424-44a7-85cc-da0c7434bbc7.png)
@@ -43,3 +43,7 @@ Insira a localização do RimWorld.
 * `<s:String x:Key="WorkshopModsDir">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100</s:String>`
 
 Insira a localização das modificações do RimWorld.
+
+## Utilização
+
+![download](https://user-images.githubusercontent.com/81825142/158068388-3785079b-3da3-452c-8aaa-31aa06b06c47.png)
