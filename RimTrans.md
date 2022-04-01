@@ -40,6 +40,16 @@ Caso suas configurações não sejam compatíveis, você deve alterar o seguinte
 
 Insira a localização do RimWorld.
 
+Caso não saiba: 
+1. Acesse a página 'Bibloteca' na Steam;
+2. Localize o RimWorld, clique com o botão direito sobre o nome e clique em 'Propriedades'.
+![image](https://user-images.githubusercontent.com/81825142/161344689-fecb5718-7e12-45fe-acda-b46637d51a6d.png)
+3. Vá à aba 'Arquivos Locais' e clique em 'Procurar...'
+![image](https://user-images.githubusercontent.com/81825142/161344772-6829ab6d-df7b-4b12-bd2f-8b73fba5e590.png)
+4. No navegador de arquivos, clique na aba de locais e copie o conteúdo (localização do RimWorld).
+![image](https://user-images.githubusercontent.com/81825142/161344936-3cf6fc1d-27b3-412d-8ef5-cd8c2d742429.png)
+
+
 * `<s:String x:Key="WorkshopModsDir">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100</s:String>`
 
 Insira a localização das modificações do RimWorld.
